@@ -1,0 +1,10 @@
+{
+  "description": "Fictional community hub documents for an educational audit. Not actual policies.",
+  "sources": [
+    {"id":"HUB-01","title":"Reception and access notice","facts":{"weekday_open":"08:00","weekday_close":"18:00","sunday_open":"closed","visitor_fee":"R0"}},
+    {"id":"HUB-02","title":"Digital access guide","facts":{"wifi":"2 hours per visit","computer_booking":"required","printing_fee":"R2 per page"}},
+    {"id":"HUB-03","title":"Training programme handout","facts":{"python_class":"Tuesday","workshop_fee":"R50","age_requirement":"16+","holiday_open":"09:00"}},
+    {"id":"HUB-04","title":"Holiday desk reminder","facts":{"holiday_open":"10:00","parking":"limited"}},
+    {"id":"HUB-05","title":"Community membership FAQ","facts":{"visitor_fee":"R0","membership":"optional","computer_booking":"required"}}
+  ]
+}

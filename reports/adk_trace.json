@@ -1,0 +1,115 @@
+{
+  "mode": "adk_offline",
+  "events": [
+    {
+      "agent": "evidence_search",
+      "message": "Found 7 evidence matches for 6 claims.",
+      "state_keys": [
+        "audit_error",
+        "audit_findings",
+        "audit_ledger",
+        "audit_revision"
+      ]
+    },
+    {
+      "agent": "critic",
+      "message": "weekday_open: supported\nweekday_close: contradicted\nvisitor_fee: supported\nwifi: contradicted\nholiday_open: conflicting\nchildcare: unknown",
+      "state_keys": [
+        "audit_findings"
+      ]
+    },
+    {
+      "agent": "reviser",
+      "message": "## Revised statement\n\nFictional source corpus only.\n- Weekday open: 08:00 [HUB-01]\n- Weekday close: 18:00 [HUB-01]\n- Visitor fee: R0 [HUB-01, HUB-05]\n- Wifi: 2 hours per visit [HUB-02]\n- Holiday open: conflicting records; verify before stating a value. [HUB-03, HUB-04]\n- Childcare: not established in the supplied records.",
+      "state_keys": [
+        "audit_revision"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "field": "weekday_open",
+      "claimed": "08:00",
+      "evidence": [
+        {
+          "source_id": "HUB-01",
+          "title": "Reception and access notice",
+          "value": "08:00"
+        }
+      ],
+      "status": "supported",
+      "canonical": "08:00"
+    },
+    {
+      "field": "weekday_close",
+      "claimed": "20:00",
+      "evidence": [
+        {
+          "source_id": "HUB-01",
+          "title": "Reception and access notice",
+          "value": "18:00"
+        }
+      ],
+      "status": "contradicted",
+      "canonical": "18:00"
+    },
+    {
+      "field": "visitor_fee",
+      "claimed": "R0",
+      "evidence": [
+        {
+          "source_id": "HUB-01",
+          "title": "Reception and access notice",
+          "value": "R0"
+        },
+        {
+          "source_id": "HUB-05",
+          "title": "Community membership FAQ",
+          "value": "R0"
+        }
+      ],
+      "status": "supported",
+      "canonical": "R0"
+    },
+    {
+      "field": "wifi",
+      "claimed": "unlimited",
+      "evidence": [
+        {
+          "source_id": "HUB-02",
+          "title": "Digital access guide",
+          "value": "2 hours per visit"
+        }
+      ],
+      "status": "contradicted",
+      "canonical": "2 hours per visit"
+    },
+    {
+      "field": "holiday_open",
+      "claimed": "09:00",
+      "evidence": [
+        {
+          "source_id": "HUB-03",
+          "title": "Training programme handout",
+          "value": "09:00"
+        },
+        {
+          "source_id": "HUB-04",
+          "title": "Holiday desk reminder",
+          "value": "10:00"
+        }
+      ],
+      "status": "conflicting",
+      "canonical": null
+    },
+    {
+      "field": "childcare",
+      "claimed": "available",
+      "evidence": [],
+      "status": "unknown",
+      "canonical": null
+    }
+  ],
+  "revised": "## Revised statement\n\nFictional source corpus only.\n- Weekday open: 08:00 [HUB-01]\n- Weekday close: 18:00 [HUB-01]\n- Visitor fee: R0 [HUB-01, HUB-05]\n- Wifi: 2 hours per visit [HUB-02]\n- Holiday open: conflicting records; verify before stating a value. [HUB-03, HUB-04]\n- Childcare: not established in the supplied records.",
+  "error": ""
+}
